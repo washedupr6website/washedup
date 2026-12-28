@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>WASHED UP | Rainbow Six Siege</title>
-  <link rel="stylesheet" href="style.css">
+  <!-- ?v=2 forces your browser to load the new white & blue CSS -->
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
@@ -13,7 +14,7 @@
     <div class="logo">WASHED <span>UP</span></div>
     <ul class="nav-links">
       <li><a href="#roster">Roster</a></li>
-      <li><a href="#socials">Socials</a></li>
+      <li><a href="#media">Media</a></li>
       <li><a href="#join">Tryouts</a></li>
     </ul>
   </nav>
@@ -63,20 +64,49 @@
     </div>
   </section>
 
-  <!-- Socials Section -->
-  <section id="socials" class="container">
-    <h2>OFFICIAL CHANNELS</h2>
-    <div class="social-grid">
-      <a href="https://www.youtube.com/@WashedUp.Esports." target="_blank" rel="noopener noreferrer" class="social-card">
-        <h3>YouTube</h3>
-        <p>Watch highlights, VODs, and team content @WashedUp.Esports.</p>
-        <span class="link-text">Subscribe &rarr;</span>
-      </a>
-      <a href="https://discord.gg/TFEW4PER7M" target="_blank" rel="noopener noreferrer" class="social-card">
-        <h3>Discord</h3>
-        <p>Hang out with the community, apply for tryouts, or set up scrims.</p>
-        <span class="link-text">Join Server &rarr;</span>
-      </a>
+  <!-- Highlights & Community Embeds Section -->
+  <section id="media" class="container">
+    <h2>HIGHLIGHTS & COMMUNITY</h2>
+    <div class="media-grid">
+      
+      <!-- YouTube Highlight Embed -->
+      <div class="media-box">
+        <div class="media-header">
+          <div>
+            <span class="role">FEATURED HIGHLIGHT</span>
+            <h3>WASHED UP Esports</h3>
+          </div>
+          <a href="https://youtube.com." target="_blank" rel="noopener noreferrer" class="btn btn-sm">Subscribe</a>
+        </div>
+        <div class="video-wrapper">
+          <!-- Replace VIDEO_ID_HERE with your actual YouTube video ID -->
+          <iframe 
+            src="https://youtube.com" 
+            title="WASHED UP Highlights" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Discord Community Card -->
+      <div class="media-box discord-box">
+        <div class="media-header">
+          <div>
+            <span class="role">OFFICIAL SERVER</span>
+            <h3>Discord Community</h3>
+          </div>
+        </div>
+        <p class="media-desc">Join our official Discord server to apply for open roster spots, schedule scrims, and hang out with the team.</p>
+        <div class="discord-perks">
+          <span>• Tryout Applications</span>
+          <span>• Scrim Scheduling</span>
+          <span>• Team Announcements</span>
+        </div>
+        <a href="https://discord.gg/TFEW4PER7M" target="_blank" rel="noopener noreferrer" class="btn full-width">Launch Discord Invite</a>
+      </div>
+
     </div>
   </section>
 
@@ -99,6 +129,6 @@
     <p>&copy; 2026 WASHED UP Esports. Not affiliated with Ubisoft.</p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
