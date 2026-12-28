@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WASHED UP | Rainbow Six Siege</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">WASHED <span>UP</span></div>
+    <ul class="nav-links">
+      <li><a href="#roster">Roster</a></li>
+      <li><a href="#matches">Matches</a></li>
+      <li><a href="#join">Tryouts</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="tag">// EST. 2026 • RAINBOW SIX SIEGE</p>
+      <h1>WE ARE <span>WASHED UP</span></h1>
+      <p class="subtitle">Zero strats. All aim. Occasionally winning rounds on accident.</p>
+      <a href="#roster" class="btn">Meet the Roster</a>
+    </div>
+  </header>
+
+  <!-- Roster Section -->
+  <section id="roster" class="container">
+    <h2>ACTIVE ROSTER</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="role">ENTRY FRAGGER</div>
+        <h3>PlayerOne</h3>
+        <p>Mains: Ash, Iana, Buck</p>
+      </div>
+      <div class="card">
+        <div class="role">FLEX / SECOND ENTRY</div>
+        <h3>PlayerTwo</h3>
+        <p>Mains: Sledge, Ace, Lesion</p>
+      </div>
+      <div class="card">
+        <div class="role">HARD BREACH / IGL</div>
+        <h3>PlayerThree</h3>
+        <p>Mains: Thermite, Hibana, Smoke</p>
+      </div>
+      <div class="card">
+        <div class="role">SUPPORT / ANCHOR</div>
+        <h3>PlayerFour</h3>
+        <p>Mains: Thatcher, Mute, Kaid</p>
+      </div>
+      <div class="card">
+        <div class="role">ROAMER / FLEX</div>
+        <h3>PlayerFive</h3>
+        <p>Mains: Vigil, Valkyrie, Nomad</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Matches Section -->
+  <section id="matches" class="container">
+    <h2>RECENT MATCHES</h2>
+    <div class="match-list">
+      <div class="match win">
+        <span>vs. Apex Predators</span>
+        <span class="map">Oregon</span>
+        <span class="score">W 7 - 5</span>
+      </div>
+      <div class="match loss">
+        <span>vs. Tactical Potatoes</span>
+        <span class="map">Clubhouse</span>
+        <span class="score">L 4 - 7</span>
+      </div>
+      <div class="match win">
+        <span>vs. AimAssist</span>
+        <span class="map">Kafe Dostoyevsky</span>
+        <span class="score">W 8 - 6</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tryouts / Contact Section -->
+  <section id="join" class="container">
+    <h2>JOIN / SCRIM WITH US</h2>
+    <form id="contact-form">
+      <input type="text" id="uplay" placeholder="Ubisoft Connect Username" required>
+      <input type="text" id="discord" placeholder="Discord Tag (e.g. user#0000)" required>
+      <select id="reason">
+        <option value="tryout">Apply for Roster / Sub</option>
+        <option value="scrim">Schedule a Scrim</option>
+      </select>
+      <button type="submit" class="btn">Send Request</button>
+      <p id="form-status"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 WASHED UP R6. Not affiliated with Ubisoft.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
