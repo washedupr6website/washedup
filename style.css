@@ -22,8 +22,8 @@ html {
 }
 
 body {
-  background-color: var(--bg-page);
-  color: var(--text-main);
+  background-color: var(--bg-page) !important;
+  color: var(--text-main) !important;
   line-height: 1.6;
 }
 
@@ -72,7 +72,7 @@ nav {
 
 /* Hero */
 .hero {
-  height: 70vh;
+  height: 65vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -127,6 +127,7 @@ nav {
   letter-spacing: 1px;
   border: 2px solid var(--accent);
   cursor: pointer;
+  text-align: center;
   transition: transform 0.2s, background-color 0.2s;
 }
 
@@ -144,6 +145,16 @@ nav {
 .btn-outline:hover {
   background-color: var(--accent-soft);
   color: var(--accent-hover);
+}
+
+.btn-sm {
+  padding: 0.5rem 1.1rem;
+  font-size: 0.8rem;
+}
+
+.full-width {
+  width: 100%;
+  margin-top: auto;
 }
 
 /* Sections */
@@ -192,7 +203,8 @@ h2 {
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 1px;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.25rem;
+  display: block;
 }
 
 .card h3 {
@@ -206,45 +218,70 @@ h2 {
   font-size: 0.9rem;
 }
 
-/* Socials Grid */
-.social-grid {
+/* Media & Embeds Grid */
+.media-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: 1.5fr 1fr;
   gap: 1.5rem;
 }
 
-.social-card {
-  display: block;
-  text-decoration: none;
+@media (max-width: 768px) {
+  .media-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.media-box {
   background-color: var(--bg-subtle);
-  padding: 1.75rem;
   border: 1px solid var(--border-light);
-  transition: border-color 0.2s, transform 0.2s;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
 }
 
-.social-card:hover {
-  border-color: var(--accent);
-  transform: translateY(-3px);
+.media-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
 }
 
-.social-card h3 {
-  color: var(--text-main);
+.media-header h3 {
   font-size: 1.3rem;
-  margin-bottom: 0.5rem;
+  color: var(--text-main);
 }
 
-.social-card p {
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+  height: 0;
+  overflow: hidden;
+  background-color: #0f172a;
+  border: 1px solid var(--border-light);
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.media-desc {
   color: var(--text-muted);
   font-size: 0.95rem;
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
 }
 
-.link-text {
-  color: var(--accent);
-  font-weight: 700;
+.discord-perks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
   font-size: 0.9rem;
-  text-transform: uppercase;
-  letter-spacing: 1px;
+  color: var(--text-main);
 }
 
 /* Form */
