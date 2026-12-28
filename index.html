@@ -13,7 +13,7 @@
     <div class="logo">WASHED <span>UP</span></div>
     <ul class="nav-links">
       <li><a href="#roster">Roster</a></li>
-      <li><a href="#matches">Matches</a></li>
+      <li><a href="#socials">Socials</a></li>
       <li><a href="#join">Tryouts</a></li>
     </ul>
   </nav>
@@ -24,7 +24,10 @@
       <p class="tag">// EST. 2026 • RAINBOW SIX SIEGE</p>
       <h1>WE ARE <span>WASHED UP</span></h1>
       <p class="subtitle">Zero strats. All aim. Occasionally winning rounds on accident.</p>
-      <a href="#roster" class="btn">Meet the Roster</a>
+      <div class="hero-buttons">
+        <a href="#roster" class="btn">Meet the Roster</a>
+        <a href="https://discord.gg/TFEW4PER7M" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Join Discord</a>
+      </div>
     </div>
   </header>
 
@@ -33,52 +36,47 @@
     <h2>ACTIVE ROSTER</h2>
     <div class="grid">
       <div class="card">
-        <div class="role">ENTRY FRAGGER</div>
-        <h3>PlayerOne</h3>
-        <p>Mains: Ash, Iana, Buck</p>
+        <div class="role">IGL / FRAGGER</div>
+        <h3>Void</h3>
+        <p>Mains: Ash, Twitch, Azami</p>
       </div>
-      <div class="card">
-        <div class="role">FLEX / SECOND ENTRY</div>
-        <h3>PlayerTwo</h3>
-        <p>Mains: Sledge, Ace, Lesion</p>
+      <div class="card tba">
+        <div class="role">OPEN ROSTER SPOT</div>
+        <h3>TBA</h3>
+        <p>To Be Announced</p>
       </div>
-      <div class="card">
-        <div class="role">HARD BREACH / IGL</div>
-        <h3>PlayerThree</h3>
-        <p>Mains: Thermite, Hibana, Smoke</p>
+      <div class="card tba">
+        <div class="role">OPEN ROSTER SPOT</div>
+        <h3>TBA</h3>
+        <p>To Be Announced</p>
       </div>
-      <div class="card">
-        <div class="role">SUPPORT / ANCHOR</div>
-        <h3>PlayerFour</h3>
-        <p>Mains: Thatcher, Mute, Kaid</p>
+      <div class="card tba">
+        <div class="role">OPEN ROSTER SPOT</div>
+        <h3>TBA</h3>
+        <p>To Be Announced</p>
       </div>
-      <div class="card">
-        <div class="role">ROAMER / FLEX</div>
-        <h3>PlayerFive</h3>
-        <p>Mains: Vigil, Valkyrie, Nomad</p>
+      <div class="card tba">
+        <div class="role">OPEN ROSTER SPOT</div>
+        <h3>TBA</h3>
+        <p>To Be Announced</p>
       </div>
     </div>
   </section>
 
-  <!-- Recent Matches Section -->
-  <section id="matches" class="container">
-    <h2>RECENT MATCHES</h2>
-    <div class="match-list">
-      <div class="match win">
-        <span>vs. Apex Predators</span>
-        <span class="map">Oregon</span>
-        <span class="score">W 7 - 5</span>
-      </div>
-      <div class="match loss">
-        <span>vs. Tactical Potatoes</span>
-        <span class="map">Clubhouse</span>
-        <span class="score">L 4 - 7</span>
-      </div>
-      <div class="match win">
-        <span>vs. AimAssist</span>
-        <span class="map">Kafe Dostoyevsky</span>
-        <span class="score">W 8 - 6</span>
-      </div>
+  <!-- Socials Section -->
+  <section id="socials" class="container">
+    <h2>OFFICIAL CHANNELS</h2>
+    <div class="social-grid">
+      <a href="https://www.youtube.com/@WashedUp.Esports." target="_blank" rel="noopener noreferrer" class="social-card">
+        <h3>YouTube</h3>
+        <p>Watch highlights, VODs, and team content @WashedUp.Esports.</p>
+        <span class="link-text">Subscribe &rarr;</span>
+      </a>
+      <a href="https://discord.gg/TFEW4PER7M" target="_blank" rel="noopener noreferrer" class="social-card">
+        <h3>Discord</h3>
+        <p>Hang out with the community, apply for tryouts, or set up scrims.</p>
+        <span class="link-text">Join Server &rarr;</span>
+      </a>
     </div>
   </section>
 
@@ -87,7 +85,7 @@
     <h2>JOIN / SCRIM WITH US</h2>
     <form id="contact-form">
       <input type="text" id="uplay" placeholder="Ubisoft Connect Username" required>
-      <input type="text" id="discord" placeholder="Discord Tag (e.g. user#0000)" required>
+      <input type="text" id="discord" placeholder="Discord Username" required>
       <select id="reason">
         <option value="tryout">Apply for Roster / Sub</option>
         <option value="scrim">Schedule a Scrim</option>
@@ -98,7 +96,7 @@
   </section>
 
   <footer>
-    <p>&copy; 2026 WASHED UP R6. Not affiliated with Ubisoft.</p>
+    <p>&copy; 2026 WASHED UP Esports. Not affiliated with Ubisoft.</p>
   </footer>
 
   <script src="script.js"></script>
