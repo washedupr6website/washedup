@@ -6,9 +6,9 @@ document.getElementById('contact-form').addEventListener('submit', function(e) {
   const status = document.getElementById('form-status');
 
   if (reason === 'tryout') {
-    status.textContent = `Tryout request received for ${uplay}. We'll message you on Discord.`;
+    status.textContent = `Tryout request received for ${uplay}. Join our Discord to follow up!`;
   } else {
-    status.textContent = `Scrim request received from ${uplay}. Ready to get slammed.`;
+    status.textContent = `Scrim request received from ${uplay}. Reach out in Discord to lock in a time.`;
   }
 
   this.reset();
